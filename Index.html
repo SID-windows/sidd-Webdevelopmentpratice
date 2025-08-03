@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Ensures compatibility with Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Responsive design for all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Linking external CSS file for styling -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Project -Calculator</title>
+  </head>
+  <body>
+    <!-- Main container to center the calculator -->
+    <div class="container">
+      <!-- Calculator box -->
+      <div class="calculator">
+        <!-- Display input for calculator results and expressions -->
+        <input type="text" id="inputBox" placeholder="0" aria-label="Calculator display" />
+        <!-- First row: AC, DEL, %, / -->
+        <div>
+          <button class="button operator">AC</button>
+          <button class="button operator">DEL</button>
+          <button class="button operator">%</button>
+          <button class="button operator">/</button>
+        </div>
+        <!-- Second row: 7, 8, 9, * -->
+        <div>
+          <button class="button">7</button>
+          <button class="button">8</button>
+          <button class="button">9</button>
+          <button class="button operator">*</button>
+        </div>
+        <!-- Third row: 4, 5, 6, - -->
+        <div>
+          <button class="button">4</button>
+          <button class="button">5</button>
+          <button class="button">6</button>
+          <button class="button operator">-</button>
+        </div>
+        <!-- Fourth row: 1, 2, 3, + -->
+        <div>
+          <button class="button">1</button>
+          <button class="button">2</button>
+          <button class="button">3</button>
+          <button class="button operator">+</button>
+        </div>
+        <!-- Fifth row: 00, 0, ., = -->
+        <div>
+          <button class="button">00</button>
+          <button class="button">0</button>
+          <button class="button">.</button>
+          <button class="button equalBtn">=</button>
+        </div>
+      </div>
+    </div>
+    <!-- Linking external JavaScript file for calculator functionality -->
+    <script src="script.js"></script>
+  </body>
+</html>
